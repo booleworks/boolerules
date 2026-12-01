@@ -56,6 +56,6 @@ additional data.  We have some small example requests for the automotive example
 
 ## Funding
 
-BooleRules development is funded by the [SofDCar project](https://sofdcar.de/):
+BooleRules development is funded by the European Union - NextGenerationEU via the [SofDCar project](https://sofdcar.de/):
 
 <img src="https://github.com/booleworks/boolerules/blob/main/assets/bmwk.png?raw=true" alt="logo" width="200">
